@@ -11,4 +11,4 @@ Run `XM` to open the menu. Transfers use the console port (`/X0`) by default, so
 | `XM DEMO.BIN /S` | Send DEMO.BIN from CP/M |
 
 Tested in both directions on a **10 MHz Z80-MBC2 at 115200 baud** with Tera Term.
-XM.COM Xmodem with menu for Z80-MBC2
+XM.COM Xmodem with menu for Z80-MBC2 
